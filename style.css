@@ -262,6 +262,10 @@ nav .btn.btn-small { padding: 9px 18px; font-size: 14.5px; color: var(--accent-f
 .feature-art img { width: min(400px, 100%); }
 .feature-art.wide img { width: 100%; max-width: 620px; }
 
+/* Let the image itself be centred, and offset the uneven shadow margin in the popup PNGs */
+.hero-art picture, .feature-art picture { display: contents; }
+.hero-art picture img, .feature-art picture img { transform: translateX(-3.15%); }
+
 /* Closing call to action */
 
 .closing { padding: 88px 0; }
